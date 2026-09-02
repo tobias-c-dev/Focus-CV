@@ -1,4 +1,4 @@
-#!/home/tobias/lock_in/LIenv/bin/python3
+#!/home/asthmaticfrog/dev/Focus-CV/.env/bin/python3
 
 import cv2
 import numpy as np
